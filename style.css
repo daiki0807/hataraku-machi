@@ -1,0 +1,25 @@
+*{box-sizing:border-box}body{margin:0;display:flex;background:#fff9ee;font:700 17px/1.55 "Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;color:#244659}main{position:relative;height:100vh;height:100dvh;flex:1;overflow:hidden;background:linear-gradient(#83dafa,#e2fafa 48%)}#sky,#world,#pins,#overlay{position:absolute;inset:0;width:100%;height:100%}#pins{pointer-events:none}button,select,input{font:inherit;color:inherit;touch-action:manipulation}button,#brand,#progress,footer{background:white;border:0;border-radius:22px;box-shadow:0 4px 0 #24547628,0 6px 16px #21446614}button{cursor:pointer;padding:10px 16px;min-height:46px}button:active{translate:0 3px;box-shadow:none}button:hover{filter:brightness(.97)}header,#brand,#progress,footer,.pin{display:flex;align-items:center;gap:10px}header{position:absolute;top:3%;left:2.5%;right:2.5%;pointer-events:none}#brand{padding:10px 19px 10px 11px;line-height:1.25;font-size:clamp(17px,2.3vw,27px)}small{display:block;font-size:.55em;color:#527484;letter-spacing:.08em;margin-bottom:3px}#progress{margin-left:auto;padding:11px 18px}#progress i{background:#e4edef;width:15px;height:15px;border-radius:50%}#progress .done{background:#10b196}#audio{width:50px;height:50px;border-radius:50%;pointer-events:auto;display:grid;place-content:center}
+footer{position:absolute;bottom:3.5%;left:50%;transform:translateX(-50%);background:#ffdf72;border:3px solid white;border-radius:40px;font-size:clamp(15px,2vw,22px);padding:11px 26px;white-space:nowrap}
+.pin{position:absolute;pointer-events:auto;transform:translate(-50%,-100%);padding:7px 13px 7px 8px;border:3px solid var(--accent);white-space:nowrap;font-size:clamp(13px,1.8vw,21px);border-radius:32px;gap:6px}
+.pin:after{content:"";position:absolute;top:100%;left:50%;transform:translateX(-50%);border:10px solid transparent;border-top:12px solid var(--accent)}
+.pin b{background:var(--accent);color:white;border-radius:50%;display:grid;place-items:center;width:1.65em;height:1.65em}
+.pin.finished{border-color:#198777;--accent:#198777!important}
+@media(max-width:760px),(max-height:540px){header{gap:4px}#brand,#progress{padding:7px;gap:5px;border-radius:14px}#brand svg{width:30px;height:30px}#progress{font-size:14px}#progress i{display:none}.pin{padding:4px 7px;gap:3px;border-width:2px}footer{padding:6px 12px}#audio{width:45px;height:45px}}
+@media(max-width:480px){.pin b{display:none}.pin{font-size:12px}}
+aside{width:min(335px,90vw);padding:12px;height:100dvh;overflow:auto;font-size:14px}aside .bar{position:sticky;top:-12px;background:#fff9ee;z-index:1;padding-bottom:8px}aside button,select{margin:4px;padding:5px 11px;min-height:39px;border-radius:12px}aside button:disabled{background:#205e64;color:white}aside label{display:flex;align-items:center;gap:6px;margin:10px 0}aside input{min-width:0;width:55%;padding:5px}input[type=range]{flex:1;accent-color:#087c79}input[type=number]{width:65px}summary{padding:9px;cursor:pointer;background:#d8efe9;margin:4px 0;border-radius:10px}#show{position:fixed;right:10px;bottom:10px}select{max-width:65%}
+@media(max-width:850px){body:has(aside:not([hidden])){flex-direction:column}aside{width:100%;height:44dvh}body:has(aside:not([hidden])) main{height:56dvh}}
+[hidden]{display:none!important}
+#overlay{background:#153e5559;display:flex;align-items:center;justify-content:center;padding:2%;font-size:var(--font);line-height:var(--line)}
+article{width:min(760px,100%);max-height:100%;overflow:auto;overscroll-behavior:contain;background:#fffdf6;border-radius:27px;padding:var(--pad);box-shadow:0 12px 50px #213c5244;animation:enter var(--fade) ease-out}
+@keyframes enter{from{opacity:.5;transform:translateY(9px)}}
+h2{font-size:1.23em;line-height:1.45;margin:.25em 0 .6em}p{margin:.65em 0}.badge{font-size:.85em}.badge b{color:var(--theme)}rt{font-size:var(--ruby)}
+.note,.record{font-size:.9em;background:#ebf3f3;border-radius:15px;padding:.65em .85em;margin:.55em 0}
+article button{width:100%;min-height:var(--button);border-radius:16px;margin-top:10px}
+.answer{border:2px solid #d7e5e5;text-align:left;display:flex;align-items:center;gap:.8em}
+.answer:hover{border-color:var(--theme);background:#fffbe7}.answer b{color:#196561;background:#d5f4eb;border-radius:50%;flex:none;width:1.7em;text-align:center;line-height:1.7}
+.next{background:#ffdb63;box-shadow:0 4px 0 #e6ad3f}
+.back{font-size:.84em;background:none;box-shadow:none;color:#376276}
+.record em{float:right;color:#046959;font-style:normal}.record strong{color:#14667c}
+textarea{font-size:16px;width:100%}#status{font-size:.85em}
+@media(min-width:940px){#overlay.right,#overlay.left{background:linear-gradient(90deg,transparent,#27445340);justify-content:flex-end}#overlay.left{justify-content:flex-start}.left article,.right article{width:43%}}
+@media(max-height:690px){article{padding:min(13px,var(--pad))}article button{margin-top:6px;padding:6px 10px}.note{padding:.4em}.badge{display:none}}
